@@ -4,24 +4,22 @@
     // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
-
         {
             "type": "java",
-            "name": "CreateTest",
+            "name": "AppLauncher",
             "request": "launch",
-            "mainClass": "generator.CreateTest",
-            "projectName": "Tests",
-            "args": 
-            [
-             "--gui"
+            "mainClass": "fr.testgenerator.AppLauncher",
+            "projectName": "Tests", "args": [
+                "--gui"
             ],
+            "vmArgs": "-Dswing.defaultlaf=javax.swing.plaf.nimbus.NimbusLookAndFeel -Dswing.systemlaf=javax.swing.plaf.nimbus.NimbusLookAndFeel"
         },
+       
         {
             "type": "java",
             "name": "Current File",
             "request": "launch",
             "mainClass": "${file}"
-        },
-       
+        }
     ]
 }
