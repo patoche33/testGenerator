@@ -37,3 +37,9 @@ target/classes/fr/testgenerator/utils/ParseUtils.class
 target/classes/fr/testgenerator/utils/RequestAnalyser.class
 target/classes/fr/testgenerator/utils/SessionAnalyser.class
 target/classes/fr/testgenerator/utils/XmlInjection.class
+.settings/
+.classpath
+.settings/org.eclipse.jdt.apt.core.prefs
+.settings/org.eclipse.jdt.core.prefs
+
+
