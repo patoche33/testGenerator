@@ -41,5 +41,4 @@ target/classes/fr/testgenerator/utils/XmlInjection.class
 .classpath
 .settings/org.eclipse.jdt.apt.core.prefs
 .settings/org.eclipse.jdt.core.prefs
-
-
+.vscode/settings.json
